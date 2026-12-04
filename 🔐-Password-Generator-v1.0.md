@@ -10,8 +10,22 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/GuillaumePois/password-generator/blob/main/images/password-generator.png?raw=true" width="100%" alt="Password Generator">
+  <img src="https://github.com/GuillaumePois/password-generator/raw/main/images/password-generator-windows.png" width="50%" alt="Password Generator">
 </p>
+
+
+---
+
+<p align="center">
+  <a href="https://github.com/GuillaumePois/password-generator/releases/latest/download/Password-Generator-Linux-v1.0.zip">
+    <img src="https://img.shields.io/badge/Télécharger-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
+  </a>
+  <a href="https://github.com/GuillaumePois/password-generator/releases/latest/download/Password-Generator-Windows-v1.0.zip">
+    <img src="https://img.shields.io/badge/Télécharger-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white">
+  </a>
+</p>
+
+
 
 ---
 
